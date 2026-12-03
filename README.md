@@ -2,7 +2,7 @@
 
 I build LLM-powered tools and test whether they hold up.
 
-I work across test automation, LLM evaluation and machine learning, and I'm based in Montreal.
+I work across test automation, LLM evaluation and machine learning, and I'm based in Toronto.
 Master of Management Analytics, Queen's University (2026).
 
 **Website:** https://maxwellqiu.github.io · **LinkedIn:** https://www.linkedin.com/in/wenyangmaxwellqiu/ · **Email:** maxwell.qiu@queensu.ca
