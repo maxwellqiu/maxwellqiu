@@ -1,21 +1,14 @@
-### Hi there 👋
-- 🔭 I’m currently working on Software Developer position
-- 🌱 I’m currently study MMA in Queens Uniervisty and Master of Interdisciplinary Artificial Intelligence in UO
-- 👯 I’m looking to collaborate on Coding
-- 🤔 I’m looking for a DS and ML opportunity
-- 📫 How to reach me: qiu.maxwell@gmail.com
-- 😄 Pronouns: He/Him/His
-<!--
-**maxwellqiu/maxwellqiu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Wenyang (Maxwell) Qiu
 
-Here are some ideas to get you started:
+I build LLM-powered tools and test whether they hold up.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I work across test automation, LLM evaluation and machine learning, and I'm based in Montreal.
+Master of Management Analytics, Queen's University (2026).
+
+**Website:** https://maxwellqiu.github.io · **LinkedIn:** https://www.linkedin.com/in/wenyangmaxwellqiu/ · **Email:** maxwell.qiu@queensu.ca
+
+## Selected work
+
+- [gbci-forecast](https://github.com/maxwellqiu/gbci-forecast): backtested forecasts of national breast-cancer mortality against the WHO target. The model-selection rule was committed before any projection ran. Paper submitted.
+- [Lightweight_U-Net](https://github.com/maxwellqiu/Lightweight_U-Net): a lightweight U-Net with Squeeze-and-Excitation blocks for breast ultrasound segmentation. Manuscript under review.
+- [ca-act-attrition](https://github.com/maxwellqiu/ca-act-attrition): calibration- and cost-aware employee attrition decisions. Working paper.
